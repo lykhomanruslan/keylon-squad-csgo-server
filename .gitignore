@@ -1,0 +1,15 @@
+*.log
+*.db
+*.sq3
+*.sql
+*.key
+*.smx
+*.so
+*.dll
+*.bsp
+.env
+webapi_authkey.txt
+token_auto_updater/
+/addons/sourcemod/configs/databases.cfg
+/addons/sourcemod/configs/admins.cfg
+/addons/sourcemod/configs/admins_simple.ini
