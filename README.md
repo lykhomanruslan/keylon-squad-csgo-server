@@ -1,4 +1,4 @@
-<p align="center"><img src="server_logo.png" alt="KEYLON SQUAD in-game server banner" width="360"></p>
+<p align="center"><img src="docs/awp-lego-match.jpg" alt="KEYLON SQUAD CS:GO scoreboard on AWP LEGO" width="900"></p>
 
 <h1 align="center">KEYLON SQUAD · CS:GO Server</h1>
 <p align="center"><strong>Legacy CS:GO · AWP LEGO · SourceMod</strong></p>
